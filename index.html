@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MUA – Makeup Artist Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="hero">
+        <nav class="navbar">
+            <h2 class="logo">KASH Glam</h2>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Professional Makeup Artist</h1>
+            <p>Enhancing beauty with creativity, passion & perfection</p>
+            <a href="#contact" class="btn">Book Appointment</a>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="service-container">
+            <div class="service-card">
+                <img src="img/bride.jpg" style="height:350px; width:300px;" alt="Bridal Makeup">
+                <h3>Bridal Makeup</h3>
+                <p>Elegant & flawless looks for your special day.</p>
+            </div>
+
+            <div class="service-card">
+                <img src="img/party.jpg" style="height:350px; width:300px;" alt="Party Makeup">
+                <h3>Party Makeup</h3>
+                <p>Glamorous makeup for any occasion.</p>
+            </div>
+
+            <div class="service-card">
+                <img src="img/hd.jpg" style="height:350px; width:300px;"alt="HD Makeup">
+                <h3>HD Makeup</h3>
+                <p>High-definition finish for camera-ready skin.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="gallery">
+        <h2 class="section-title">Gallery</h2>
+
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="img/a.jpg" alt="">
+                <p>Soft Glam Makeup Look</p>
+            </div>
+            <div class="gallery-item">
+                <img src="img/f.jpg" alt="">
+                <p>Classic Bridal Look</p>
+            </div>
+            <div class="gallery-item">
+                <img src="img/c.jpg" alt="">
+                <p>Smokey Eye Glam</p>
+            </div>
+            <div class="gallery-item">
+                <img src="img/d.jpg" alt="">
+                <p>HD Bold Makeup</p>
+            </div>
+            <div class="gallery-item">
+                <img src="img/e.jpg" alt="">
+                <p>Minimal Nude Makeup</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Contact Me</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <textarea placeholder="Your Message" rows="4"></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Kash Glam | All Rights Reserved.</p>
+    </footer>
+    <script>
+    const navLinks = document.querySelectorAll('.nav-links a');
+    const menuToggle = document.getElementById('menu-toggle');
+
+    navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            menuToggle.checked = false;
+        });
+    });
+</script>
+
+</body>
+</html>
